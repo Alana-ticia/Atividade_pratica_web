@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscrição - Escola de Música</title>
+</head>
+<body>
+    <table width="100%" cellspacing="10" cellpadding="5">
+        <tr>
+            <td width="100"><a href="index.html"><img src="images/logo.png" width="80"></a></td>
+            <td> <a href="index.html">Início</a> </td>
+            <td><a href="inscricao.html">Inscrição</a> </td>
+            <td> <a href="horarios.html">Horários</a> </td>
+             <td><a href="contato.html">Contato</a></td>
+        </tr>
+    </table>
+    <hr>
+
+    <h1>Formulário de Inscrição</h1>
+
+    <form action="https://escola.ifrs.edu/cadastro.php" method="get">
+        <p>
+            Nome Completo:<br>
+            <input type="text" name="nome" id="name" placeholder="Seu Nome" required>
+        </p>
+
+        <p>
+            Email:<br>
+            <input type="email" name="email" id="email" placeholder="Seu Email" required>
+        </p>
+
+        <p>
+            Data de Nascimento:<br>
+            <input type="date" name="data_nascimento" id="nasc" required>
+        </p>
+
+        <p>
+            Curso Desejado:<br>
+            <select name="curso" required>
+                <option value="">Selecione um curso</option>
+                <option value="V">Violão</option>
+                <option value="P">Piano</option>
+                <option value="B">Bateria</option>
+            </select>
+        </p>
+
+        <p>
+            Horário Preferido:<br>
+            <input type="radio" name="horario" id="manha" value="manha" required> Manhã
+            <input type="radio" name="horario" id="tarde" value="tarde"> Tarde
+            <input type="radio" name="horario" id="noite" value="noite"> Noite
+        </p>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Limpar">
+    </form>
+</body>
+</html>
